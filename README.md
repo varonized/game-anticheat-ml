@@ -20,8 +20,8 @@ Dataset berisi 1.000 catatan telemetri statistik pemain FPS dengan 6 fitur utama
 - **Target (`is_cheater`)**: `0` = Pemain Normal, `1` = Terindikasi Cheater
 
 ## 📈 Hasil Eksplorasi Data (EDA)
-![Perbandingan Headshot Ratio](assets/eda_headshot_ratio.png)
-![Sebaran KD Ratio vs Akurasi](assets/eda_kd_vs_accuracy.png)
+![Perbandingan Headshot Ratio](data/eda_headshot_ratio.png)
+![Sebaran KD Ratio vs Akurasi](data/eda_kd_vs_accuracy.png)
 
 ## ⚙️ Cara Menjalankan Model (Demo Interaktif)
 1. Clone atau unduh repositori ini:
